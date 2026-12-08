@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 08 Dec 2026 08:52:39 +0000
+Label: SRE Agent
+Origin: SRE Agent
+Suite: stable
+MD5Sum:
+ 080a8d8c7c70579f5fba8501c4ce09e8              947 main/binary-amd64/Packages
+ 6981b20195277375104e188f92644ece              649 main/binary-amd64/Packages.gz
+ 47931be7d657461ba434d4a7be789c0d              947 main/binary-arm64/Packages
+ b4cbfb766f46a222dda8e6bde2446282              650 main/binary-arm64/Packages.gz
+SHA1:
+ 7a473510f1d2e79bc2d7853347d3d8dbcef469d3              947 main/binary-amd64/Packages
+ 1bbac5afaea25fb64a1f8793d0c6e82556764f06              649 main/binary-amd64/Packages.gz
+ c5c55434641b32761e56c31b1e44ed1b9e241943              947 main/binary-arm64/Packages
+ 9947603d240c798f9f723a2565781de649e75d49              650 main/binary-arm64/Packages.gz
+SHA256:
+ c9939cffa4410e510a5f8eb49d23863f2031068304842bd26ef2c28c1bec7d75              947 main/binary-amd64/Packages
+ 63e65145f97a3088778f5b7c5bc2ca559101f279cdea74e684cdfd611f5c5624              649 main/binary-amd64/Packages.gz
+ a5f15e8d7204dea35c81402ee5722f41b6936165f42f86187808adbe8677fdfa              947 main/binary-arm64/Packages
+ fbf6846e501d9e86b88c0acd14221ad22e4c2fae68952f09aca4a728f8c4e456              650 main/binary-arm64/Packages.gz
+SHA512:
+ 44fcabbcb0c32ec6918e4a3b49b389ae024dbbcfc69f6c59cb051acd21543e933ef042872aae2046bbee1223f8129a09e188710082960ff00ee80a82c9e2d426              947 main/binary-amd64/Packages
+ 86287b20c12c2a82ed3c4ad5c12f7a0b221957825863c00d04f4c2a779667d3adc9e87a4741f30b55840bddf62ca4bb5779a2e282fdf83ee21a358c22217910f              649 main/binary-amd64/Packages.gz
+ 64ea3fe7eb983a1527a6cdd60204fd55f704646c17b96f229092ff46a739b515d7eb5a8ba1cd5df7539de58ad91aeb5d0c9c4e467d150d055ff5b02adc2b9f89              947 main/binary-arm64/Packages
+ 72e08b3f8edd17c015f5f6e877d4e95695f208c7a035c6df8f99b6cbadb9dbd39d09fa58d2a7b1812109b4ad1ace43542cbf089932fdc157d8abcb844e116d0b              650 main/binary-arm64/Packages.gz

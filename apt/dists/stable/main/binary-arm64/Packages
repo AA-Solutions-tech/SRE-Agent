@@ -1,0 +1,21 @@
+Package: sre-agent
+Architecture: arm64
+Version: 1.2.1-1
+Priority: optional
+Section: admin
+Maintainer: AA Solutions <AA-Solutions-tech@users.noreply.github.com>
+Installed-Size: 220979
+Depends: git, ca-certificates, passwd, util-linux
+Recommends: openssh-client
+Filename: pool/main/sre-agent_1.2.1-1_arm64.deb
+Size: 63029614
+MD5sum: cfae535085f4909ff397363cd7904204
+SHA1: ee0129af71b8f298d1e3085ac8fb8eb60148456b
+SHA256: 709e20e33cf5bfa02816823f526db39cef916035aebb7358ef12ea4fdda09830
+SHA512: e118c5e6bc53c50c203f842cda639b86abe4bb935c9e3b886731acb4a349fbd13da1eaf25c40b852ec1ba39ea4c3b6bc0ec20f6250cc916b2498bb082db348d4
+Homepage: https://github.com/AA-Solutions-tech/SRE-Agent
+Description: Autonomous SRE agent.
+ Watches application logs, files incidents with a root-cause analysis, can write a fix
+ and ship it as a pull request after human approval. Ships its own Python 3.12 runtime
+ in /opt/sre-agent, runs as the sre-agent systemd service.
+
