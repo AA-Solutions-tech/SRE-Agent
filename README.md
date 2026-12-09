@@ -6,6 +6,8 @@ This repository only holds release downloads; see **[Releases](https://github.co
 **Guide:** the step-by-step [deployment guide](docs/SRE-Agent-Deployment-Guide.md) covers a new install and an upgrade
 ([HTML version](docs/SRE-Agent-Deployment-Guide.html), open it in a browser after downloading).
 
+**Docker:** to upgrade a Docker install, follow the [Docker upgrade guide](docs/Docker-Upgrade-Guide.md). Latest version: 1.2.4.
+
 ## Supported systems
 
 | System | Package |
